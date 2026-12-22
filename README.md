@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 13 | 11 |
+| 14 | 11 |
 
 ---
 
@@ -16,7 +16,7 @@
 - [bitmasks](#bitmasks) (6)
 - [brute force](#brute-force) (1)
 - [constructive algorithms](#constructive-algorithms) (4)
-- [dp](#dp) (1)
+- [dp](#dp) (2)
 - [graphs](#graphs) (1)
 - [greedy](#greedy) (3)
 - [implementation](#implementation) (2)
@@ -65,6 +65,7 @@
 
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
+| 983B | [XOR-pyramid](https://codeforces.com/contest/983/problem/B) | 1800 | [C++23 (GCC 14-64, msys2)](https://github.com/habibprogrammerbd/codeforces-solutions/blob/HEAD/983/B%20-%20XOR-pyramid/solution.cpp) |
 | 983C | [Elevator](https://codeforces.com/contest/983/problem/C) | 2400 | [C++23 (GCC 14-64, msys2)](https://github.com/habibprogrammerbd/codeforces-solutions/blob/HEAD/983/C%20-%20Elevator/solution.cpp) |
 
 ### graphs
