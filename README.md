@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 14 | 11 |
+| 15 | 12 |
 
 ---
 
@@ -16,6 +16,7 @@
 - [bitmasks](#bitmasks) (6)
 - [brute force](#brute-force) (1)
 - [constructive algorithms](#constructive-algorithms) (4)
+- [data structures](#data-structures) (1)
 - [dp](#dp) (2)
 - [graphs](#graphs) (1)
 - [greedy](#greedy) (3)
@@ -60,6 +61,12 @@
 | 1726B | [Mainak and Interesting Sequence](https://codeforces.com/contest/1726/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/habibprogrammerbd/codeforces-solutions/blob/HEAD/1726/B%20-%20Mainak%20and%20Interesting%20Sequence/solution.cpp) |
 | 1991B | [AND Reconstruction](https://codeforces.com/contest/1991/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/habibprogrammerbd/codeforces-solutions/blob/HEAD/1991/B%20-%20AND%20Reconstruction/solution.cpp) |
 | 1994B | [Fun Game](https://codeforces.com/contest/1994/problem/B) | 1100 | [C++23 (GCC 14-64, msys2)](https://github.com/habibprogrammerbd/codeforces-solutions/blob/HEAD/1994/B%20-%20Fun%20Game/solution.cpp) |
+
+### data structures
+
+| # | Problem | Difficulty | Solution |
+|---|---------|------------|----------|
+| 983D | [Arkady and Rectangles](https://codeforces.com/contest/983/problem/D) | 3300 | [C++23 (GCC 14-64, msys2)](https://github.com/habibprogrammerbd/codeforces-solutions/blob/HEAD/983/D%20-%20Arkady%20and%20Rectangles/solution.cpp) |
 
 ### dp
 
